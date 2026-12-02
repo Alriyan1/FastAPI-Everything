@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <title>Learing FastAPI</title>
+    </head>
+    <body>
+        
+        <p>
+            {{ name }}
+        </p>
+        <table class="table">
+            <tr>
+                <th>Dog name</th>
+                <th>Dog type</th>
+            </tr>
+            {% for dog in dogs %}
+            <tr>
+                <td> {{dog.name}} </td>
+                <td> {{dog.type}} </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </body>
+</html>
